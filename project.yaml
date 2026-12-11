@@ -6,16 +6,22 @@ slug: "karmada"
 name: "Karmada"
 description: "Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration"
 type: "project"
-project_lead: "kevin-wangzefeng" # TODO: AUTO-DETECTED — please verify
-slack_channels: # TODO: AUTO-DETECTED — please verify the channel(s) below
+project_lead: "kevin-wangzefeng"
+slack_channels:
   - name: "#karmada"
     link: "https://cloud-native.slack.com/messages/karmada"
     primary: true
 
 maturity_log:
-  - phase: "incubating"
+  - phase: "sandbox"
     date: "2021-09-14T00:00:00Z"
-    issue: "https://github.com/cncf/toc/pull/954" # TODO: AUTO-DETECTED — please verify
+    issue: "https://github.com/cncf/sandbox/issues/239"
+  - phase: "incubating"
+    date: "2023-12-12T00:00:00Z"
+    issue: "https://github.com/cncf/toc/pull/986"
+  - phase: "graduated"
+    date: "2026-09-03T00:00:00Z"
+    issue: "https://github.com/cncf/toc/issues/1572"
 
 repositories:
   - "https://github.com/karmada-io/karmada"
